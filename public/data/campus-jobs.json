@@ -11,7 +11,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.397366+00:00",
+    "postedAt": "2026-12-21T21:43:25.515423+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -20,8 +20,8 @@
     "type": "campus",
     "tags": [
       "smartx",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -37,7 +37,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.397352+00:00",
+    "postedAt": "2026-12-21T21:43:25.515411+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -45,9 +45,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
+      "中控信息",
       "产品",
-      "中控信息"
+      "校招"
     ],
     "featured": false
   },
@@ -63,7 +63,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.397287+00:00",
+    "postedAt": "2026-12-21T21:43:25.515360+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -71,9 +71,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "平安银行",
+      "产品",
       "校招",
-      "产品"
+      "平安银行"
     ],
     "featured": false
   },
@@ -89,7 +89,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.397274+00:00",
+    "postedAt": "2026-12-21T21:43:25.515349+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -98,8 +98,8 @@
     "type": "campus",
     "tags": [
       "招商银行信用卡",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -115,7 +115,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.397215+00:00",
+    "postedAt": "2026-12-21T21:43:25.515303+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -123,9 +123,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "小米",
+      "产品",
       "校招",
-      "产品"
+      "小米"
     ],
     "featured": false
   },
@@ -141,7 +141,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.397203+00:00",
+    "postedAt": "2026-12-21T21:43:25.515294+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -149,9 +149,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "小米",
+      "产品",
       "校招",
-      "产品"
+      "小米"
     ],
     "featured": false
   },
@@ -167,7 +167,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.397185+00:00",
+    "postedAt": "2026-12-21T21:43:25.515290+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -175,9 +175,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "小米",
+      "产品",
       "校招",
-      "产品"
+      "小米"
     ],
     "featured": false
   },
@@ -193,7 +193,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.397158+00:00",
+    "postedAt": "2026-12-21T21:43:25.515268+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -201,8 +201,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "OPPO"
     ],
     "featured": false
@@ -219,7 +219,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396531+00:00",
+    "postedAt": "2026-12-21T21:43:25.514778+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -227,9 +227,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "全灵"
+      "全灵",
+      "校招"
     ],
     "featured": false
   },
@@ -245,7 +245,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396525+00:00",
+    "postedAt": "2026-12-21T21:43:25.514774+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -253,9 +253,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "全灵"
+      "全灵",
+      "校招"
     ],
     "featured": false
   },
@@ -271,7 +271,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396508+00:00",
+    "postedAt": "2026-12-21T21:43:25.514762+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -279,9 +279,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
+      "产品",
       "拼多多",
-      "校招",
-      "产品"
+      "校招"
     ],
     "featured": false
   },
@@ -297,7 +297,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396451+00:00",
+    "postedAt": "2026-12-21T21:43:25.514719+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -305,8 +305,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "网易"
     ],
     "featured": false
@@ -323,7 +323,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396398+00:00",
+    "postedAt": "2026-12-21T21:43:25.514675+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -331,9 +331,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "携程旅行",
+      "产品",
       "校招",
-      "产品"
+      "携程旅行"
     ],
     "featured": false
   },
@@ -349,7 +349,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396332+00:00",
+    "postedAt": "2026-12-21T21:43:25.514621+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -357,9 +357,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "帆软",
+      "产品",
       "校招",
-      "产品"
+      "帆软"
     ],
     "featured": false
   },
@@ -375,7 +375,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396319+00:00",
+    "postedAt": "2026-12-21T21:43:25.514610+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -383,9 +383,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "七牛云"
+      "七牛云",
+      "校招"
     ],
     "featured": false
   },
@@ -401,7 +401,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396305+00:00",
+    "postedAt": "2026-12-21T21:43:25.514600+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -409,9 +409,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "深信服",
+      "产品",
       "校招",
-      "产品"
+      "深信服"
     ],
     "featured": false
   },
@@ -427,7 +427,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396292+00:00",
+    "postedAt": "2026-12-21T21:43:25.514589+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -435,8 +435,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "腾讯云智"
     ],
     "featured": false
@@ -453,7 +453,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396278+00:00",
+    "postedAt": "2026-12-21T21:43:25.514578+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -461,9 +461,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "金山软件",
+      "产品",
       "校招",
-      "产品"
+      "金山软件"
     ],
     "featured": false
   },
@@ -479,7 +479,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396264+00:00",
+    "postedAt": "2026-12-21T21:43:25.514567+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -487,8 +487,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "北森"
     ],
     "featured": false
@@ -505,7 +505,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396238+00:00",
+    "postedAt": "2026-12-21T21:43:25.514546+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -513,9 +513,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "平安银行",
+      "产品",
       "校招",
-      "产品"
+      "平安银行"
     ],
     "featured": false
   },
@@ -531,7 +531,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396225+00:00",
+    "postedAt": "2026-12-21T21:43:25.514535+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -539,9 +539,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "招商银行",
+      "产品",
       "校招",
-      "产品"
+      "招商银行"
     ],
     "featured": false
   },
@@ -557,7 +557,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396211+00:00",
+    "postedAt": "2026-12-21T21:43:25.514525+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -566,8 +566,8 @@
     "type": "campus",
     "tags": [
       "中国银行",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -583,7 +583,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396168+00:00",
+    "postedAt": "2026-12-21T21:43:25.514504+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -591,9 +591,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "吉利",
+      "产品",
       "校招",
-      "产品"
+      "吉利"
     ],
     "featured": false
   },
@@ -609,7 +609,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396154+00:00",
+    "postedAt": "2026-12-21T21:43:25.514493+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -617,8 +617,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "小鹏"
     ],
     "featured": false
@@ -635,7 +635,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396140+00:00",
+    "postedAt": "2026-12-21T21:43:25.514482+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -643,9 +643,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "联想",
+      "产品",
       "校招",
-      "产品"
+      "联想"
     ],
     "featured": false
   },
@@ -661,7 +661,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396126+00:00",
+    "postedAt": "2026-12-21T21:43:25.514472+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -669,9 +669,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "理想"
+      "理想",
+      "校招"
     ],
     "featured": false
   },
@@ -687,7 +687,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396112+00:00",
+    "postedAt": "2026-12-21T21:43:25.514461+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -695,9 +695,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "蔚来",
+      "产品",
       "校招",
-      "产品"
+      "蔚来"
     ],
     "featured": false
   },
@@ -713,7 +713,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396090+00:00",
+    "postedAt": "2026-12-21T21:43:25.514443+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -721,9 +721,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "叠纸",
+      "产品",
       "校招",
-      "产品"
+      "叠纸"
     ],
     "featured": false
   },
@@ -739,7 +739,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396079+00:00",
+    "postedAt": "2026-12-21T21:43:25.514435+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -747,8 +747,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "腾讯游戏"
     ],
     "featured": false
@@ -765,7 +765,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396075+00:00",
+    "postedAt": "2026-12-21T21:43:25.514431+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -773,8 +773,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "腾讯游戏"
     ],
     "featured": false
@@ -791,7 +791,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396061+00:00",
+    "postedAt": "2026-12-21T21:43:25.514420+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -799,9 +799,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "网易游戏",
+      "产品",
       "校招",
-      "产品"
+      "网易游戏"
     ],
     "featured": false
   },
@@ -817,7 +817,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396056+00:00",
+    "postedAt": "2026-12-21T21:43:25.514416+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -825,9 +825,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "网易游戏",
+      "产品",
       "校招",
-      "产品"
+      "网易游戏"
     ],
     "featured": false
   },
@@ -843,7 +843,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396043+00:00",
+    "postedAt": "2026-12-21T21:43:25.514406+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -851,9 +851,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
+      "产品",
       "完美世界",
-      "校招",
-      "产品"
+      "校招"
     ],
     "featured": false
   },
@@ -869,7 +869,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396034+00:00",
+    "postedAt": "2026-12-21T21:43:25.514398+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -877,9 +877,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "米哈游",
+      "产品",
       "校招",
-      "产品"
+      "米哈游"
     ],
     "featured": false
   },
@@ -895,7 +895,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396030+00:00",
+    "postedAt": "2026-12-21T21:43:25.514395+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -903,9 +903,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "米哈游",
+      "产品",
       "校招",
-      "产品"
+      "米哈游"
     ],
     "featured": false
   },
@@ -921,7 +921,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.396004+00:00",
+    "postedAt": "2026-12-21T21:43:25.514374+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -929,9 +929,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "戴尔",
+      "产品",
       "校招",
-      "产品"
+      "戴尔"
     ],
     "featured": false
   },
@@ -947,7 +947,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395992+00:00",
+    "postedAt": "2026-12-21T21:43:25.514365+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -955,9 +955,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "戴尔",
+      "产品",
       "校招",
-      "产品"
+      "戴尔"
     ],
     "featured": false
   },
@@ -973,7 +973,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395984+00:00",
+    "postedAt": "2026-12-21T21:43:25.514359+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -981,8 +981,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "高通"
     ],
     "featured": false
@@ -999,7 +999,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395973+00:00",
+    "postedAt": "2026-12-21T21:43:25.514350+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1007,8 +1007,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "高通"
     ],
     "featured": false
@@ -1025,7 +1025,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395965+00:00",
+    "postedAt": "2026-12-21T21:43:25.514344+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1033,9 +1033,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "IBM"
+      "IBM",
+      "校招"
     ],
     "featured": false
   },
@@ -1051,7 +1051,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395953+00:00",
+    "postedAt": "2026-12-21T21:43:25.514334+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1059,9 +1059,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "IBM"
+      "IBM",
+      "校招"
     ],
     "featured": false
   },
@@ -1077,7 +1077,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395939+00:00",
+    "postedAt": "2026-12-21T21:43:25.514323+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1085,9 +1085,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "英特尔",
+      "产品",
       "校招",
-      "产品"
+      "英特尔"
     ],
     "featured": false
   },
@@ -1103,7 +1103,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395935+00:00",
+    "postedAt": "2026-12-21T21:43:25.514320+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1111,9 +1111,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "英特尔",
+      "产品",
       "校招",
-      "产品"
+      "英特尔"
     ],
     "featured": false
   },
@@ -1129,7 +1129,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395924+00:00",
+    "postedAt": "2026-12-21T21:43:25.514312+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1137,9 +1137,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "英特尔",
+      "产品",
       "校招",
-      "产品"
+      "英特尔"
     ],
     "featured": false
   },
@@ -1155,7 +1155,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395916+00:00",
+    "postedAt": "2026-12-21T21:43:25.514305+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1163,9 +1163,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "苹果",
+      "产品",
       "校招",
-      "产品"
+      "苹果"
     ],
     "featured": false
   },
@@ -1181,7 +1181,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395906+00:00",
+    "postedAt": "2026-12-21T21:43:25.514297+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1189,9 +1189,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "苹果",
+      "产品",
       "校招",
-      "产品"
+      "苹果"
     ],
     "featured": false
   },
@@ -1207,7 +1207,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395890+00:00",
+    "postedAt": "2026-12-21T21:43:25.514284+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1216,8 +1216,8 @@
     "type": "campus",
     "tags": [
       "微软",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -1233,7 +1233,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395880+00:00",
+    "postedAt": "2026-12-21T21:43:25.514276+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1242,8 +1242,8 @@
     "type": "campus",
     "tags": [
       "微软",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -1259,7 +1259,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395850+00:00",
+    "postedAt": "2026-12-21T21:43:25.514252+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1267,9 +1267,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "oppo",
+      "产品",
       "校招",
-      "产品"
+      "oppo"
     ],
     "featured": false
   },
@@ -1285,7 +1285,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395840+00:00",
+    "postedAt": "2026-12-21T21:43:25.514244+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1293,9 +1293,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "oppo",
+      "产品",
       "校招",
-      "产品"
+      "oppo"
     ],
     "featured": false
   },
@@ -1311,7 +1311,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395829+00:00",
+    "postedAt": "2026-12-21T21:43:25.514235+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1319,9 +1319,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "oppo",
+      "产品",
       "校招",
-      "产品"
+      "oppo"
     ],
     "featured": false
   },
@@ -1337,7 +1337,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395818+00:00",
+    "postedAt": "2026-12-21T21:43:25.514227+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1345,9 +1345,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "oppo",
+      "产品",
       "校招",
-      "产品"
+      "oppo"
     ],
     "featured": false
   },
@@ -1363,7 +1363,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395808+00:00",
+    "postedAt": "2026-12-21T21:43:25.514219+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1371,9 +1371,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "oppo",
+      "产品",
       "校招",
-      "产品"
+      "oppo"
     ],
     "featured": false
   },
@@ -1389,7 +1389,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395797+00:00",
+    "postedAt": "2026-12-21T21:43:25.514210+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1397,9 +1397,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "oppo",
+      "产品",
       "校招",
-      "产品"
+      "oppo"
     ],
     "featured": false
   },
@@ -1415,7 +1415,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395786+00:00",
+    "postedAt": "2026-12-21T21:43:25.514202+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1423,9 +1423,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "oppo",
+      "产品",
       "校招",
-      "产品"
+      "oppo"
     ],
     "featured": false
   },
@@ -1441,7 +1441,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395781+00:00",
+    "postedAt": "2026-12-21T21:43:25.514198+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1449,9 +1449,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "oppo",
+      "产品",
       "校招",
-      "产品"
+      "oppo"
     ],
     "featured": false
   },
@@ -1467,7 +1467,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395777+00:00",
+    "postedAt": "2026-12-21T21:43:25.514194+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1475,9 +1475,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "oppo",
+      "产品",
       "校招",
-      "产品"
+      "oppo"
     ],
     "featured": false
   },
@@ -1493,7 +1493,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395766+00:00",
+    "postedAt": "2026-12-21T21:43:25.514186+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1501,9 +1501,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "oppo",
+      "产品",
       "校招",
-      "产品"
+      "oppo"
     ],
     "featured": false
   },
@@ -1519,7 +1519,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395751+00:00",
+    "postedAt": "2026-12-21T21:43:25.514174+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1528,8 +1528,8 @@
     "type": "campus",
     "tags": [
       "vivo",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -1545,7 +1545,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395741+00:00",
+    "postedAt": "2026-12-21T21:43:25.514166+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1554,8 +1554,8 @@
     "type": "campus",
     "tags": [
       "vivo",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -1571,7 +1571,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395730+00:00",
+    "postedAt": "2026-12-21T21:43:25.514157+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1580,8 +1580,8 @@
     "type": "campus",
     "tags": [
       "vivo",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -1597,7 +1597,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395720+00:00",
+    "postedAt": "2026-12-21T21:43:25.514149+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1606,8 +1606,8 @@
     "type": "campus",
     "tags": [
       "vivo",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -1623,7 +1623,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395715+00:00",
+    "postedAt": "2026-12-21T21:43:25.514145+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1632,8 +1632,8 @@
     "type": "campus",
     "tags": [
       "vivo",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -1649,7 +1649,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395711+00:00",
+    "postedAt": "2026-12-21T21:43:25.514142+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1658,8 +1658,8 @@
     "type": "campus",
     "tags": [
       "vivo",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -1675,7 +1675,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395699+00:00",
+    "postedAt": "2026-12-21T21:43:25.514134+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1684,8 +1684,8 @@
     "type": "campus",
     "tags": [
       "vivo",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -1701,7 +1701,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395683+00:00",
+    "postedAt": "2026-12-21T21:43:25.514120+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1709,9 +1709,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
+      "产品",
       "360",
-      "校招",
-      "产品"
+      "校招"
     ],
     "featured": false
   },
@@ -1727,7 +1727,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395678+00:00",
+    "postedAt": "2026-12-21T21:43:25.514116+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1735,9 +1735,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
+      "产品",
       "360",
-      "校招",
-      "产品"
+      "校招"
     ],
     "featured": false
   },
@@ -1753,7 +1753,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395667+00:00",
+    "postedAt": "2026-12-21T21:43:25.514108+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1761,9 +1761,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
+      "产品",
       "360",
-      "校招",
-      "产品"
+      "校招"
     ],
     "featured": false
   },
@@ -1779,7 +1779,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395653+00:00",
+    "postedAt": "2026-12-21T21:43:25.514096+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1787,9 +1787,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "哔哩哔哩",
+      "产品",
       "校招",
-      "产品"
+      "哔哩哔哩"
     ],
     "featured": false
   },
@@ -1805,7 +1805,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395649+00:00",
+    "postedAt": "2026-12-21T21:43:25.514092+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1813,9 +1813,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "哔哩哔哩",
+      "产品",
       "校招",
-      "产品"
+      "哔哩哔哩"
     ],
     "featured": false
   },
@@ -1831,7 +1831,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395638+00:00",
+    "postedAt": "2026-12-21T21:43:25.514084+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1839,9 +1839,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "哔哩哔哩",
+      "产品",
       "校招",
-      "产品"
+      "哔哩哔哩"
     ],
     "featured": false
   },
@@ -1857,7 +1857,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395622+00:00",
+    "postedAt": "2026-12-21T21:43:25.514070+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1865,9 +1865,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "小红书"
+      "小红书",
+      "校招"
     ],
     "featured": false
   },
@@ -1883,7 +1883,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395612+00:00",
+    "postedAt": "2026-12-21T21:43:25.514056+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1891,9 +1891,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "小红书"
+      "小红书",
+      "校招"
     ],
     "featured": false
   },
@@ -1909,7 +1909,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395607+00:00",
+    "postedAt": "2026-12-21T21:43:25.514050+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1917,9 +1917,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "小红书"
+      "小红书",
+      "校招"
     ],
     "featured": false
   },
@@ -1935,7 +1935,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395602+00:00",
+    "postedAt": "2026-12-21T21:43:25.514044+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1943,9 +1943,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "小红书"
+      "小红书",
+      "校招"
     ],
     "featured": false
   },
@@ -1961,7 +1961,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395596+00:00",
+    "postedAt": "2026-12-21T21:43:25.514022+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1969,9 +1969,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "小红书"
+      "小红书",
+      "校招"
     ],
     "featured": false
   },
@@ -1987,7 +1987,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395585+00:00",
+    "postedAt": "2026-12-21T21:43:25.514009+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -1995,9 +1995,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
-      "小红书"
+      "小红书",
+      "校招"
     ],
     "featured": false
   },
@@ -2013,7 +2013,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395576+00:00",
+    "postedAt": "2026-12-21T21:43:25.513998+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2021,9 +2021,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
+      "产品",
       "拼多多",
-      "校招",
-      "产品"
+      "校招"
     ],
     "featured": false
   },
@@ -2039,7 +2039,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395571+00:00",
+    "postedAt": "2026-12-21T21:43:25.513993+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2047,9 +2047,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
+      "产品",
       "拼多多",
-      "校招",
-      "产品"
+      "校招"
     ],
     "featured": false
   },
@@ -2065,7 +2065,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395557+00:00",
+    "postedAt": "2026-12-21T21:43:25.513975+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2073,9 +2073,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "小米",
+      "产品",
       "校招",
-      "产品"
+      "小米"
     ],
     "featured": false
   },
@@ -2091,7 +2091,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395543+00:00",
+    "postedAt": "2026-12-21T21:43:25.513958+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2099,9 +2099,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
+      "华为",
       "产品",
-      "华为"
+      "校招"
     ],
     "featured": false
   },
@@ -2117,7 +2117,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395527+00:00",
+    "postedAt": "2026-12-21T21:43:25.513940+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2125,8 +2125,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "网易"
     ],
     "featured": false
@@ -2143,7 +2143,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395509+00:00",
+    "postedAt": "2026-12-21T21:43:25.513925+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2151,8 +2151,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "美团"
     ],
     "featured": false
@@ -2169,7 +2169,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395495+00:00",
+    "postedAt": "2026-12-21T21:43:25.513908+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2177,8 +2177,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "字节跳动"
     ],
     "featured": false
@@ -2195,7 +2195,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395480+00:00",
+    "postedAt": "2026-12-21T21:43:25.513891+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2203,8 +2203,8 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "阿里巴巴"
     ],
     "featured": false
@@ -2221,7 +2221,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395463+00:00",
+    "postedAt": "2026-12-21T21:43:25.513870+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2229,9 +2229,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "公司",
+      "产品",
       "校招",
-      "产品"
+      "公司"
     ],
     "featured": false
   },
@@ -2247,7 +2247,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395447+00:00",
+    "postedAt": "2026-12-21T21:43:25.513854+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2255,9 +2255,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "快手",
+      "产品",
       "校招",
-      "产品"
+      "快手"
     ],
     "featured": false
   },
@@ -2273,7 +2273,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395428+00:00",
+    "postedAt": "2026-12-21T21:43:25.513836+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2281,9 +2281,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "京东",
+      "产品",
       "校招",
-      "产品"
+      "京东"
     ],
     "featured": false
   },
@@ -2299,7 +2299,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395406+00:00",
+    "postedAt": "2026-12-21T21:43:25.513818+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2308,8 +2308,8 @@
     "type": "campus",
     "tags": [
       "腾讯",
-      "校招",
-      "产品"
+      "产品",
+      "校招"
     ],
     "featured": false
   },
@@ -2325,7 +2325,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.395357+00:00",
+    "postedAt": "2026-12-21T21:43:25.513766+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2333,9 +2333,9 @@
     "source": "github/Campus2026",
     "type": "campus",
     "tags": [
-      "百度",
+      "产品",
       "校招",
-      "产品"
+      "百度"
     ],
     "featured": false
   },
@@ -2351,7 +2351,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.273465+00:00",
+    "postedAt": "2026-12-21T21:43:25.383519+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2359,8 +2359,8 @@
     "source": "github/0voice/2026春招",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "点击查看"
     ],
     "featured": false
@@ -2377,7 +2377,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.273218+00:00",
+    "postedAt": "2026-12-21T21:43:25.383329+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2385,8 +2385,8 @@
     "source": "github/0voice/2026春招",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "点击查看"
     ],
     "featured": false
@@ -2403,7 +2403,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.273171+00:00",
+    "postedAt": "2026-12-21T21:43:25.383302+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2411,8 +2411,8 @@
     "source": "github/0voice/2026春招",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "点击查看"
     ],
     "featured": false
@@ -2429,7 +2429,7 @@
     "education": "本科及以上",
     "experience": "应届",
     "category": "产品",
-    "postedAt": "2026-12-21T07:20:50.269541+00:00",
+    "postedAt": "2026-12-21T21:43:25.380420+00:00",
     "deadline": "",
     "description": "",
     "requirements": [],
@@ -2437,9 +2437,65 @@
     "source": "github/0voice/2026春招",
     "type": "campus",
     "tags": [
-      "校招",
       "产品",
+      "校招",
       "点击查看"
+    ],
+    "featured": false
+  },
+  {
+    "id": "e5c5d3642b7e",
+    "title": "【实习】平面设计-解限机项目",
+    "company": "西山居",
+    "companyLogo": "",
+    "industry": "游戏",
+    "city": "珠海市",
+    "location": "珠海市",
+    "salary": "面议",
+    "education": null,
+    "experience": "应届",
+    "category": "美术音频",
+    "postedAt": "2026-12-21T16:10:48.000Z",
+    "deadline": "",
+    "description": "岗位职责：1.线上宣发设计：根据活动主视觉和设计规范，制作社媒海报、活动长图、平台封面等宣传图；2.游戏内界面美术素材设计制作：协助制作游戏内相关平面美术资源等；3.视觉素材制作：参与视觉要素搜集、资产整理、修图与合成，结合项目需求使用AI工具辅助制作背景、氛围元素和辅助图形。岗位要求：1.在校生，视觉传达、数字媒体艺术、平面设计等相关美术专业优先，需提供能体现平面设计能力的作品集；2.能使用 Photoshop完成排版、修图和基础合成，能使用Illustrator 或同类矢量工具处理文字和图形；3.具备良好的版式、字体、色彩和信息层级意识，能在统一视觉规范下完成多规格延展；4.具备基础AI辅助设计能力，能使用至少一种AI图像生成或编辑工具，根据设计需求生成构图参考、制作基础素材或辅助修图，并能判断输出是否符合项目风格和使用需求；5.能理解设计需求，根据反馈迭代，并按约定时间完成设计任务。",
+    "requirements": [
+      "岗位职责：1.线上宣发设计：根据活动主视觉和设计规范，制作社媒海报、活动长图、平台封面等宣传图；2.游戏内界面美术素材设计制作：协助制作游戏内相关平面美术资源等；3.视觉素材制作：参与视觉要素搜集、资产整理、修图与合成，结合项目需求使用AI"
+    ],
+    "applyUrl": "https://hr.xishanju.com/campus",
+    "source": "moka",
+    "type": "campus",
+    "tags": [
+      "西山居",
+      "美术音频",
+      "校招"
+    ],
+    "featured": false
+  },
+  {
+    "id": "a9f17a29b9df",
+    "title": "媒介实习生（27届）",
+    "company": "知乎",
+    "companyLogo": "",
+    "industry": "互联网/社区",
+    "city": "",
+    "location": "",
+    "salary": "面议",
+    "education": null,
+    "experience": "应届",
+    "category": "实习生",
+    "postedAt": "2026-12-21T10:01:39.000Z",
+    "deadline": "",
+    "description": "岗位职责：1.&nbsp;准确详细了解客户需求，为客户提供及时快捷的相关信息，熟知内部资源及相关政策规范，确保给予客户的信息真实、准确2.&nbsp;制作并修改排期，运用媒介经验和知识，提供能够确保广告效果的排期，确保排期提供的及时及准确性3.&nbsp;确保合同制作无误及执行，及时催促创意，监督广告正常播发，并监控数据，完成数据分析，输出结案报告并给出投放建议4.&nbsp;客户问题发生前，及时预警并控制风险；发生时，快速定位关键问题，协同相关人员高效处理。保持内外部沟通顺畅，确保信息及时传递、分工合理，推动问题有效解决。5.&nbsp;&nbsp;能够合理安排时间和工作内容，对工作紧急及重要程度准确判断并排序处理岗位要求：1、27届，本科及以上学历2、具备良好专业知识、有媒体或广告公司媒介相关经验3、熟悉互联网媒体特性4、耐心细致，稳重踏实，责任性强，工作积极主动5、具有团队协作精神，抗压性强",
+    "requirements": [
+      "岗位职责：1.&nbsp;准确详细了解客户需求，为客户提供及时快捷的相关信息，熟知内部资源及相关政策规范，确保给予客户的信息真实、准确2.&nbsp;制作并修改排期，运用媒介经验和知识，提供能够确保广告效果的排期，确保排期提供的及时及准确性"
+    ],
+    "applyUrl": "https://job.zhihu.com/campus",
+    "source": "moka",
+    "type": "campus",
+    "tags": [
+      "知乎",
+      "校招",
+      "实习生"
     ],
     "featured": false
   },
@@ -2465,9 +2521,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2493,9 +2549,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2521,9 +2577,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2549,9 +2605,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "校招",
+      "大疆",
       "产品",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2577,9 +2633,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2605,9 +2661,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2633,9 +2689,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "校招",
+      "大疆",
       "产品",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2661,9 +2717,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "校招",
-      "嵌入式",
-      "大疆"
+      "嵌入式"
     ],
     "featured": false
   },
@@ -2689,9 +2745,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "校招",
-      "嵌入式",
-      "大疆"
+      "嵌入式"
     ],
     "featured": false
   },
@@ -2717,9 +2773,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "校招",
-      "嵌入式",
-      "大疆"
+      "嵌入式"
     ],
     "featured": false
   },
@@ -2745,9 +2801,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "校招",
-      "嵌入式",
-      "大疆"
+      "嵌入式"
     ],
     "featured": false
   },
@@ -2773,9 +2829,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2802,8 +2858,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "机械与力学"
+      "机械与力学",
+      "校招"
     ],
     "featured": false
   },
@@ -2829,9 +2885,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2858,8 +2914,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "芯片"
+      "芯片",
+      "校招"
     ],
     "featured": false
   },
@@ -2885,9 +2941,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "供应链管理",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2913,9 +2969,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2941,9 +2997,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "供应链管理",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -2970,8 +3026,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "软件"
+      "软件",
+      "校招"
     ],
     "featured": false
   },
@@ -2998,8 +3054,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "软件"
+      "软件",
+      "校招"
     ],
     "featured": false
   },
@@ -3025,9 +3081,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "校招",
+      "大疆",
       "财务",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3053,9 +3109,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "校招",
+      "大疆",
       "硬件",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3081,9 +3137,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "市场",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3137,9 +3193,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "市场",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3165,9 +3221,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3193,8 +3249,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "校招",
       "供应链工程",
+      "校招",
       "大疆"
     ],
     "featured": false
@@ -3221,9 +3277,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3249,9 +3305,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "电商",
+      "大疆",
       "校招",
-      "大疆"
+      "电商"
     ],
     "featured": false
   },
@@ -3277,8 +3333,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "校招",
       "供应链工程",
+      "校招",
       "大疆"
     ],
     "featured": false
@@ -3305,9 +3361,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3333,9 +3389,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "校招",
+      "大疆",
       "财务",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3389,9 +3445,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "市场",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3417,9 +3473,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "校招",
-      "销售",
-      "大疆"
+      "销售"
     ],
     "featured": false
   },
@@ -3445,9 +3501,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "校招",
-      "销售",
-      "大疆"
+      "销售"
     ],
     "featured": false
   },
@@ -3474,8 +3530,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "软件"
+      "软件",
+      "校招"
     ],
     "featured": false
   },
@@ -3501,9 +3557,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "市场",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3529,9 +3585,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "市场",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3557,9 +3613,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3585,9 +3641,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3613,9 +3669,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3641,9 +3697,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3669,9 +3725,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3697,9 +3753,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3754,8 +3810,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "机械与力学"
+      "机械与力学",
+      "校招"
     ],
     "featured": false
   },
@@ -3782,8 +3838,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "机械与力学"
+      "机械与力学",
+      "校招"
     ],
     "featured": false
   },
@@ -3809,9 +3865,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3838,8 +3894,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "芯片"
+      "芯片",
+      "校招"
     ],
     "featured": false
   },
@@ -3865,9 +3921,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3893,9 +3949,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3921,9 +3977,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3949,9 +4005,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -3977,9 +4033,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4005,9 +4061,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4033,9 +4089,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4061,9 +4117,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4089,9 +4145,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4117,9 +4173,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "光学",
+      "大疆",
       "校招",
-      "大疆"
+      "光学"
     ],
     "featured": false
   },
@@ -4146,8 +4202,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "机械与力学"
+      "机械与力学",
+      "校招"
     ],
     "featured": false
   },
@@ -4173,9 +4229,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4201,9 +4257,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4229,9 +4285,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "校招",
-      "嵌入式",
-      "大疆"
+      "嵌入式"
     ],
     "featured": false
   },
@@ -4258,8 +4314,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "软件"
+      "软件",
+      "校招"
     ],
     "featured": false
   },
@@ -4286,8 +4342,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "芯片"
+      "芯片",
+      "校招"
     ],
     "featured": false
   },
@@ -4314,8 +4370,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "芯片"
+      "芯片",
+      "校招"
     ],
     "featured": false
   },
@@ -4341,9 +4397,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4369,9 +4425,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "校招",
+      "大疆",
       "硬件",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4397,9 +4453,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4425,9 +4481,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4453,9 +4509,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4481,9 +4537,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4509,9 +4565,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4537,9 +4593,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4565,9 +4621,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4677,9 +4733,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4705,9 +4761,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "光学",
+      "大疆",
       "校招",
-      "大疆"
+      "光学"
     ],
     "featured": false
   },
@@ -4734,8 +4790,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "软件"
+      "软件",
+      "校招"
     ],
     "featured": false
   },
@@ -4762,8 +4818,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "芯片"
+      "芯片",
+      "校招"
     ],
     "featured": false
   },
@@ -4789,9 +4845,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4817,9 +4873,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4845,9 +4901,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4873,9 +4929,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4901,9 +4957,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4929,9 +4985,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4957,9 +5013,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -4985,9 +5041,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -5013,9 +5069,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -5042,8 +5098,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "机械与力学"
+      "机械与力学",
+      "校招"
     ],
     "featured": false
   },
@@ -5070,8 +5126,8 @@
     "type": "campus",
     "tags": [
       "大疆",
-      "校招",
-      "芯片"
+      "芯片",
+      "校招"
     ],
     "featured": false
   },
@@ -5097,9 +5153,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -5125,9 +5181,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "校招",
+      "大疆",
       "硬件",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -5153,9 +5209,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "大疆",
+      "工艺开发",
       "校招",
-      "工艺开发"
+      "大疆"
     ],
     "featured": false
   },
@@ -5181,9 +5237,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "校招",
+      "大疆",
       "产品",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -5209,9 +5265,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
+      "校招"
     ],
     "featured": false
   },
@@ -5237,37 +5293,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "大疆",
       "算法",
-      "校招",
-      "大疆"
-    ],
-    "featured": false
-  },
-  {
-    "id": "013f5b0cd333",
-    "title": "媒介转正实习生",
-    "company": "知乎",
-    "companyLogo": "",
-    "industry": "互联网/社区",
-    "city": "",
-    "location": "",
-    "salary": "面议",
-    "education": null,
-    "experience": "应届",
-    "category": "实习生",
-    "postedAt": "2026-12-18T09:03:01.000Z",
-    "deadline": "",
-    "description": "岗位职责：1.&nbsp;准确详细了解客户需求，为客户提供及时快捷的相关信息，熟知内部资源及相关政策规范，确保给予客户的信息真实、准确2.&nbsp;制作并修改排期，运用媒介经验和知识，提供能够确保广告效果的排期，确保排期提供的及时及准确性3.&nbsp;确保合同制作无误及执行，及时催促创意，监督广告正常播发，并监控数据，完成数据分析，输出结案报告并给出投放建议4.&nbsp;客户问题发生前，及时预警并控制风险；发生时，快速定位关键问题，协同相关人员高效处理。保持内外部沟通顺畅，确保信息及时传递、分工合理，推动问题有效解决。5.&nbsp;&nbsp;能够合理安排时间和工作内容，对工作紧急及重要程度准确判断并排序处理岗位要求：1、27届，本科及以上学历2、具备良好专业知识、有媒体或广告公司媒介相关经验3、熟悉互联网媒体特性4、耐心细致，稳重踏实，责任性强，工作积极主动5、具有团队协作精神，抗压性强",
-    "requirements": [
-      "岗位职责：1.&nbsp;准确详细了解客户需求，为客户提供及时快捷的相关信息，熟知内部资源及相关政策规范，确保给予客户的信息真实、准确2.&nbsp;制作并修改排期，运用媒介经验和知识，提供能够确保广告效果的排期，确保排期提供的及时及准确性"
-    ],
-    "applyUrl": "https://job.zhihu.com/campus",
-    "source": "moka",
-    "type": "campus",
-    "tags": [
-      "知乎",
-      "校招",
-      "实习生"
+      "校招"
     ],
     "featured": false
   },
@@ -5294,8 +5322,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -5321,9 +5349,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -5349,9 +5377,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -5406,8 +5434,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -5433,9 +5461,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -5461,9 +5489,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -5489,9 +5517,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -5517,9 +5545,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -5545,9 +5573,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -5573,9 +5601,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -5602,8 +5630,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -5629,9 +5657,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -5685,9 +5713,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "市场类/Marketing&BD"
+      "市场类/Marketing&BD",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -5713,9 +5741,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "众安保险",
+      "产品",
       "校招",
-      "产品"
+      "众安保险"
     ],
     "featured": false
   },
@@ -5798,8 +5826,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -5825,9 +5853,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "搜狐",
-      "校招"
+      "校招",
+      "技术类"
     ],
     "featured": false
   },
@@ -5853,9 +5881,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "搜狐",
-      "校招"
+      "校招",
+      "技术类"
     ],
     "featured": false
   },
@@ -5881,9 +5909,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招",
       "职能类/Corporate Functions",
-      "月之暗面",
-      "校招"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -5909,9 +5937,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招",
       "职能类/Corporate Functions",
-      "月之暗面",
-      "校招"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -5937,9 +5965,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -5965,9 +5993,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "众安保险",
+      "校招",
       "人力资源",
-      "校招"
+      "众安保险"
     ],
     "featured": false
   },
@@ -6021,8 +6049,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
+      "月之暗面",
       "运营类/Operation"
     ],
     "featured": false
@@ -6049,9 +6077,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -6078,8 +6106,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6105,9 +6133,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -6134,8 +6162,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6162,8 +6190,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6189,9 +6217,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -6218,8 +6246,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6245,8 +6273,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
+      "月之暗面",
       "运营类/Operation"
     ],
     "featured": false
@@ -6273,9 +6301,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "众安保险",
+      "资产管理",
       "校招",
-      "资产管理"
+      "众安保险"
     ],
     "featured": false
   },
@@ -6301,9 +6329,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招",
       "职能类/Corporate Functions",
-      "月之暗面",
-      "校招"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6329,9 +6357,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招",
       "职能类/Corporate Functions",
-      "月之暗面",
-      "校招"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6357,9 +6385,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招",
       "职能类/Corporate Functions",
-      "月之暗面",
-      "校招"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6385,9 +6413,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "市场类/Marketing&BD"
+      "市场类/Marketing&BD",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6470,8 +6498,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6498,8 +6526,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6525,9 +6553,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招",
       "职能类/Corporate Functions",
-      "月之暗面",
-      "校招"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6553,9 +6581,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -6581,8 +6609,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
+      "月之暗面",
       "运营类/Operation"
     ],
     "featured": false
@@ -6610,8 +6638,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6637,9 +6665,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "算法类/AI",
       "校招",
-      "算法类/AI"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6665,9 +6693,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -6693,9 +6721,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6721,9 +6749,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "算法类/AI",
       "校招",
-      "算法类/AI"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6749,8 +6777,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
+      "月之暗面",
       "运营类/Operation"
     ],
     "featured": false
@@ -6778,8 +6806,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6803,9 +6831,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "算法类/AI",
       "校招",
-      "算法类/AI"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6831,9 +6859,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "算法类/AI",
       "校招",
-      "算法类/AI"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6859,9 +6887,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "算法类/AI",
       "校招",
-      "算法类/AI"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -6887,9 +6915,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -6943,9 +6971,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -6971,9 +6999,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "运营类",
       "搜狐",
-      "校招",
-      "运营类"
+      "校招"
     ],
     "featured": false
   },
@@ -6999,9 +7027,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -7027,9 +7055,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招",
       "职能类/Corporate Functions",
-      "月之暗面",
-      "校招"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7055,8 +7083,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
+      "月之暗面",
       "运营类/Operation"
     ],
     "featured": false
@@ -7083,8 +7111,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
+      "月之暗面",
       "运营类/Operation"
     ],
     "featured": false
@@ -7111,9 +7139,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招",
       "职能类/Corporate Functions",
-      "月之暗面",
-      "校招"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7139,9 +7167,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "市场类/Marketing&BD"
+      "市场类/Marketing&BD",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7167,9 +7195,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "设计类/Design"
+      "设计类/Design",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7195,9 +7223,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "搜狐",
-      "校招"
+      "校招",
+      "技术类"
     ],
     "featured": false
   },
@@ -7223,9 +7251,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7252,8 +7280,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7279,9 +7307,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "市场类/Marketing&BD"
+      "市场类/Marketing&BD",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7307,9 +7335,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "市场类/Marketing&BD"
+      "市场类/Marketing&BD",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7335,8 +7363,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
+      "月之暗面",
       "运营类/Operation"
     ],
     "featured": false
@@ -7363,9 +7391,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "市场类/Marketing&BD"
+      "市场类/Marketing&BD",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7391,9 +7419,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "市场类/Marketing&BD"
+      "市场类/Marketing&BD",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7419,9 +7447,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7447,9 +7475,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -7475,9 +7503,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -7501,9 +7529,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -7586,8 +7614,8 @@
     "type": "campus",
     "tags": [
       "滴滴出行",
-      "商分-数据科学",
-      "校招"
+      "校招",
+      "商分-数据科学"
     ],
     "featured": false
   },
@@ -7613,9 +7641,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招",
       "职能类/Corporate Functions",
-      "月之暗面",
-      "校招"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7642,36 +7670,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
-    ],
-    "featured": false
-  },
-  {
-    "id": "43d2b1d7f7a7",
-    "title": "27届秋招-数据分析师",
-    "company": "滴滴出行",
-    "companyLogo": "",
-    "industry": "互联网",
-    "city": "",
-    "location": "",
-    "salary": "面议",
-    "education": "硕士",
-    "experience": "应届",
-    "category": "商分-数据科学",
-    "postedAt": "2026-10-16T16:19:58.000Z",
-    "deadline": "",
-    "description": "岗位职责：1、科学方法与评估体系建设：参与实验设计、因果推断与科学评估方法的研究、验证和应用，结合业务场景优化分析框架，探索非实验场景的评估路径，沉淀可复用的方法与案例；2、评估产品与平台落地：参与随机实验、观测性因果推断、异动归因等评估产品建设，将科学方法与实验管理规范转化为平台能力和分析工具，提升业务评估效率与结果可信度；3、AI 与科学评估融合：探索大模型在实验设计、分析代码生成、结果解读与科学性检查中的应用，参与构建评估类 Skill、Agent 和自动化分析流程；通过方法校验、案例评测与结果核验，提升 AI 分析的准确性、稳定性与可复现性；4、关键业务评估问题分析：参与公司重要业务线的实验分析与策略效果评估，完成数据处理、方法验证和结果解读；针对无法开展 AB 实验的场景，应用适合的因果推断方法，识别方法假设与结论边界，为业务决策提供依据；5、科学评估文化建设：参与标准评估流程、操作规范及知识案例建设，协助开展研讨班、圆桌会和业务培训，推广科学实验与因果评估方法，提升业务团队的评估能力。任职要求：1、2027届毕业生，硕士及以上学历，统计学、数据科学、数学、计算机、计量经济学等相关专业；2、有数据科学、实验评估或因果分析相关科研、实习经历者优先；3、具备扎实的概率论与数理统计基础，理解统计检验、回归分析及 AB 实验基本原理；对因果推断与实验科学有浓厚兴趣，了解 DID、SDID、SCM 等方法或有相关项目经历者优先；4、熟练使用 SQL、Python，熟悉 Pandas、NumPy 等常用数据分析工具，能够完成数据处理、统计分析与方法验证；具备良好的数据敏感度，能结合业务问题清晰表达分析结论；5、对 AI 与数据科学的结合有强烈好奇心，有使用 ChatGPT、Claude Code 等工具开展分析、编程或搭建工作流的实践；能够核验 AI 生成的代码与结论，对方法适用性和结果正确性保持独立判断。有 Agent、Skill 或自动化分析项目经历者优先；6、愿意深耕科学评估与中台能力建设，善于将具体问题抽象为可复用的方法；学习主动、诚实严谨，具备良好的沟通协作能力与责任心，乐于通过技术和方法解决实际业务问题。",
-    "requirements": [
-      "岗位职责：1、科学方法与评估体系建设：参与实验设计、因果推断与科学评估方法的研究、验证和应用，结合业务场景优化分析框架，探索非实验场景的评估路径，沉淀可复用的方法与案例；2、评估产品与平台落地：参与随机实验、观测性因果推断、异动归因等评估产"
-    ],
-    "applyUrl": "https://didiglobal.jobs.f.mioffice.cn/campus",
-    "source": "moka",
-    "type": "campus",
-    "tags": [
-      "滴滴出行",
-      "商分-数据科学",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7697,9 +7697,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -7725,8 +7725,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
+      "月之暗面",
       "运营类/Operation"
     ],
     "featured": false
@@ -7753,9 +7753,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -7808,8 +7808,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7835,9 +7835,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7863,9 +7863,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "设计类/Design"
+      "设计类/Design",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7891,9 +7891,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -7919,9 +7919,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -7947,9 +7947,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -7975,9 +7975,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -8003,9 +8003,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -8339,8 +8339,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "工程-后端研发",
       "滴滴出行",
+      "工程-后端研发",
       "校招"
     ],
     "featured": false
@@ -8367,9 +8367,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "运营类",
       "搜狐",
-      "校招",
-      "运营类"
+      "校招"
     ],
     "featured": false
   },
@@ -8395,9 +8395,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -8423,8 +8423,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "工程-后端研发",
       "滴滴出行",
+      "工程-后端研发",
       "校招"
     ],
     "featured": false
@@ -8451,8 +8451,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "工程-后端研发",
       "滴滴出行",
+      "工程-后端研发",
       "校招"
     ],
     "featured": false
@@ -8479,9 +8479,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "运营类",
       "搜狐",
-      "校招",
-      "运营类"
+      "校招"
     ],
     "featured": false
   },
@@ -8507,9 +8507,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "搜狐",
-      "校招"
+      "校招",
+      "技术类"
     ],
     "featured": false
   },
@@ -8535,8 +8535,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "工程-后端研发",
       "滴滴出行",
+      "工程-后端研发",
       "校招"
     ],
     "featured": false
@@ -8562,8 +8562,8 @@
     "type": "campus",
     "tags": [
       "滴滴出行",
-      "商分-数据科学",
-      "校招"
+      "校招",
+      "商分-数据科学"
     ],
     "featured": false
   },
@@ -8588,8 +8588,8 @@
     "type": "campus",
     "tags": [
       "滴滴出行",
-      "商分-商业分析",
-      "校招"
+      "校招",
+      "商分-商业分析"
     ],
     "featured": false
   },
@@ -8615,8 +8615,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "工程-后端研发",
       "滴滴出行",
+      "工程-后端研发",
       "校招"
     ],
     "featured": false
@@ -8671,9 +8671,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -8699,9 +8699,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "众安保险",
+      "产品",
       "校招",
-      "产品"
+      "众安保险"
     ],
     "featured": false
   },
@@ -8727,9 +8727,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -8755,9 +8755,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -8839,9 +8839,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -8867,9 +8867,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -8895,9 +8895,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -8923,9 +8923,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "设计类/Design"
+      "设计类/Design",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -8951,9 +8951,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -8979,9 +8979,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -9007,9 +9007,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "产品类/Product",
       "校招",
-      "月之暗面"
+      "月之暗面",
+      "产品类/Product"
     ],
     "featured": false
   },
@@ -9035,9 +9035,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "市场类/Marketing&BD"
+      "市场类/Marketing&BD",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -9063,8 +9063,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
+      "月之暗面",
       "运营类/Operation"
     ],
     "featured": false
@@ -9092,8 +9092,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -9119,9 +9119,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "设计类/Design"
+      "设计类/Design",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -9148,8 +9148,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -9175,8 +9175,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "工程-后端研发",
       "滴滴出行",
+      "工程-后端研发",
       "校招"
     ],
     "featured": false
@@ -9203,9 +9203,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "工程-运维",
+      "滴滴出行",
       "校招",
-      "滴滴出行"
+      "工程-运维"
     ],
     "featured": false
   },
@@ -9231,9 +9231,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "搜狐",
-      "校招"
+      "校招",
+      "技术类"
     ],
     "featured": false
   },
@@ -9259,9 +9259,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "搜狐",
-      "校招"
+      "校招",
+      "技术类"
     ],
     "featured": false
   },
@@ -9287,9 +9287,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "搜狐",
-      "校招"
+      "校招",
+      "技术类"
     ],
     "featured": false
   },
@@ -9315,9 +9315,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "搜狐",
-      "校招"
+      "校招",
+      "技术类"
     ],
     "featured": false
   },
@@ -9343,9 +9343,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "新浪",
       "校招",
-      "其他"
+      "其他",
+      "新浪"
     ],
     "featured": false
   },
@@ -9399,9 +9399,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -9483,9 +9483,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -9511,9 +9511,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -9539,9 +9539,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -9567,9 +9567,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "众安保险",
+      "校招",
       "校园招聘",
-      "校招"
+      "众安保险"
     ],
     "featured": false
   },
@@ -9595,9 +9595,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -9623,9 +9623,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -9651,9 +9651,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "新浪",
       "校招",
-      "其他"
+      "其他",
+      "新浪"
     ],
     "featured": false
   },
@@ -9679,9 +9679,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "运营类",
       "搜狐",
-      "校招",
-      "运营类"
+      "校招"
     ],
     "featured": false
   },
@@ -9707,9 +9707,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "产品",
       "搜狐",
-      "校招",
-      "产品"
+      "校招"
     ],
     "featured": false
   },
@@ -9735,9 +9735,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "新浪",
       "校招",
-      "其他"
+      "其他",
+      "新浪"
     ],
     "featured": false
   },
@@ -9764,8 +9764,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -9791,8 +9791,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
+      "月之暗面",
       "运营类/Operation"
     ],
     "featured": false
@@ -9819,9 +9819,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "算法类/AI",
       "校招",
-      "算法类/AI"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -9848,8 +9848,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -9876,8 +9876,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -9904,8 +9904,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -9987,9 +9987,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "运营类",
       "搜狐",
-      "校招",
-      "运营类"
+      "校招"
     ],
     "featured": false
   },
@@ -10015,9 +10015,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "产品",
       "搜狐",
-      "校招",
-      "产品"
+      "校招"
     ],
     "featured": false
   },
@@ -10043,9 +10043,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -10071,9 +10071,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "校招生",
       "知乎",
-      "校招",
-      "校招生"
+      "校招"
     ],
     "featured": false
   },
@@ -10099,8 +10099,8 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
+      "月之暗面",
       "运营类/Operation"
     ],
     "featured": false
@@ -10127,9 +10127,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "搜狐",
-      "校招"
+      "校招",
+      "技术类"
     ],
     "featured": false
   },
@@ -10155,9 +10155,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "搜狐",
-      "校招"
+      "校招",
+      "技术类"
     ],
     "featured": false
   },
@@ -10183,9 +10183,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "搜狐",
-      "校招"
+      "校招",
+      "技术类"
     ],
     "featured": false
   },
@@ -10211,9 +10211,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -10267,9 +10267,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "西山居",
       "运营发行",
-      "校招"
+      "校招",
+      "西山居"
     ],
     "featured": false
   },
@@ -10296,8 +10296,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -10324,8 +10324,8 @@
     "type": "campus",
     "tags": [
       "技术类/Technical",
-      "月之暗面",
-      "校招"
+      "校招",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -10352,8 +10352,8 @@
     "type": "campus",
     "tags": [
       "西山居",
-      "职能综合",
-      "校招"
+      "校招",
+      "职能综合"
     ],
     "featured": false
   },
@@ -10379,9 +10379,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -10407,9 +10407,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "其他"
+      "其他",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -10463,9 +10463,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
+      "产品",
       "知乎",
-      "校招",
-      "产品"
+      "校招"
     ],
     "featured": false
   },
@@ -10519,9 +10519,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "设计类/Design"
+      "设计类/Design",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -10547,9 +10547,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
+      "产品",
       "校招",
-      "产品"
+      "月之暗面"
     ],
     "featured": false
   },
@@ -10575,9 +10575,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "其他"
+      "其他",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -10603,9 +10603,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "其他"
+      "其他",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -10631,9 +10631,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "月之暗面",
       "校招",
-      "其他"
+      "其他",
+      "月之暗面"
     ],
     "featured": false
   },
@@ -10687,9 +10687,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "职能类",
       "校招",
-      "影石Insta360"
+      "影石Insta360",
+      "职能类"
     ],
     "featured": false
   },
@@ -10715,9 +10715,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "职能类",
       "校招",
-      "影石Insta360"
+      "影石Insta360",
+      "职能类"
     ],
     "featured": false
   },
@@ -10743,9 +10743,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "技术类",
       "校招",
-      "影石Insta360"
+      "影石Insta360",
+      "技术类"
     ],
     "featured": false
   },
@@ -10771,9 +10771,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "职能类",
       "校招",
-      "影石Insta360"
+      "影石Insta360",
+      "职能类"
     ],
     "featured": false
   },
@@ -10799,9 +10799,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "职能类",
       "校招",
-      "影石Insta360"
+      "影石Insta360",
+      "职能类"
     ],
     "featured": false
   },
@@ -10827,9 +10827,9 @@
     "source": "moka",
     "type": "campus",
     "tags": [
-      "影石Insta360",
+      "运营类",
       "校招",
-      "运营类"
+      "影石Insta360"
     ],
     "featured": false
   }
